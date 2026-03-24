@@ -1,0 +1,10 @@
+[project]
+name = "grep-cli"
+version = "0.2.0"
+description = "CLI tool to search GitHub data using the grep.app API"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "colorama>=0.4.6",
+    "requests>=2.32.5",
+]
